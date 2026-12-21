@@ -1,0 +1,146 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0a0f1d;
+  color: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.shell {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 0 6px;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 0 28px;
+}
+
+.panel {
+  background: rgba(13, 20, 35, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+.panel label:not(:first-child) {
+  margin-top: 16px;
+}
+
+input[type="text"],
+input[type="password"],
+textarea {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: #f1f5f9;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+textarea {
+  font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+  line-height: 1.5;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: rgba(34, 211, 238, 0.5);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row.space-between {
+  align-items: center;
+  justify-content: space-between;
+}
+
+button {
+  background: #22d3ee;
+  color: #0a0f1d;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #1e293b;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+#generateBtn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px;
+}
+
+.hint {
+  color: #64748b;
+  font-size: 12px;
+  margin: 10px 0 0;
+  line-height: 1.5;
+}
+
+.hint a {
+  color: #22d3ee;
+}
+
+.status-panel {
+  padding: 14px 20px;
+}
+
+.status {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.status[data-state="idle"] { color: #64748b; }
+.status[data-state="generating"] { color: #22d3ee; }
+.status[data-state="done"] { color: #4ade80; }
+.status[data-state="error"] { color: #f87171; }
+
+#output {
+  font-size: 13px;
+}

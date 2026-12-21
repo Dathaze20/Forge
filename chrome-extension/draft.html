@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Gems Draft Assistant</title>
+  <link rel="stylesheet" href="draft.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <h1>Golden Gems Draft Assistant</h1>
+      <p class="subtitle">Sourced rough drafts from your own research. Nothing is invented, and nothing is sent anywhere except Google's Gemini API.</p>
+    </header>
+
+    <section class="panel">
+      <label for="apiKey">Gemini API key</label>
+      <div class="row">
+        <input id="apiKey" type="password" placeholder="Paste your Gemini API key" autocomplete="off" />
+        <button id="saveKeyBtn" type="button">Save</button>
+      </div>
+      <p class="hint">Stored only in this browser (chrome.storage.local) on this device. Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a>.</p>
+    </section>
+
+    <section class="panel">
+      <label for="subject">Subject</label>
+      <input id="subject" type="text" placeholder="Who or what is this draft about?" />
+
+      <label for="dossier">Research dossier (paste your notes, quotes, and source links here)</label>
+      <textarea id="dossier" rows="10" placeholder="Paste everything you have already researched, with the actual source link next to each fact. The draft can only cite what is in here."></textarea>
+
+      <button id="generateBtn" type="button" disabled>Generate Draft</button>
+    </section>
+
+    <section class="panel status-panel">
+      <div id="status" class="status" data-state="idle">Idle</div>
+    </section>
+
+    <section class="panel output-panel" hidden id="outputSection">
+      <div class="row space-between">
+        <label for="output">Draft</label>
+        <button id="downloadBtn" type="button" disabled>Download .md</button>
+      </div>
+      <textarea id="output" rows="24" readonly></textarea>
+    </section>
+  </main>
+
+  <script src="draft.js"></script>
+</body>
+</html>

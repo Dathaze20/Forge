@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Golden Gems Draft Assistant",
+  "version": "1.0.0",
+  "description": "Turns pasted, source-linked research into a sourced Golden Gems style rough draft. Personal tool, not published to the Chrome Web Store.",
+  "action": {
+    "default_title": "Golden Gems Draft Assistant"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage"]
+}
